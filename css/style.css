@@ -1,6 +1,16 @@
+/* Improve Font Awesome loading performance */
+@font-face {
+  font-family: "Font Awesome 6 Free";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/webfonts/fa-solid-900.woff2")
+    format("woff2");
+}
 /****** General ***********/
 * {
   font-family: "Raleway", sans-serif;
+  box-sizing: border-box;
 }
 
 :root {
@@ -53,7 +63,7 @@ header {
 
 .header_links a:hover {
   color: var(--main-color);
-  border-color: 2px solid var(--main-color);
+  border-top-color: var(--main-color);
 }
 
 #magnifyingGlass {
@@ -123,7 +133,11 @@ button {
 .section-title-btnContainer {
   width: 100%;
   display: flex;
-  height: 40px;
+  min-height: 40px;
+  height: auto;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
   margin: 20px 0;
 }
 
@@ -150,11 +164,11 @@ button {
 .btn {
   display: flex;
   align-items: center;
-  height: 20px;
-  width: 125px;
+  min-height: 40px;
+  width: auto;
   padding: 10px;
   background-color: white;
-  border: 0.5px solid var(--main-bg-color);
+  border: 2px solid #d9d9d9;
   border-radius: 50px;
   margin-left: 10px;
 }
@@ -229,7 +243,8 @@ button {
 .hebergements {
   display: flex;
   flex-direction: column;
-  width: 65%;
+  flex: 2;
+  min-width: 0;
   gap: 20px;
 }
 .hebergements-cards {
@@ -240,12 +255,14 @@ button {
 }
 
 .hebergements-cards a {
-  width: 30%;
+  flex: 1;
+  min-width: 0;
 }
 .hebergements-cards .card {
   display: flex;
   flex-direction: column;
-  width: clamp(100px, 100%, 1000px);
+  width: 100%;
+  height: 100%;
 }
 
 .hebergements-cards img {
@@ -279,7 +296,8 @@ button {
 }
 /****** Populaires ***********/
 .populaires {
-  width: 32%;
+  flex: 1;
+  min-width: 0;
 }
 
 .populaires-title {
@@ -341,16 +359,16 @@ button {
 }
 
 .activities a {
-  margin: 20px;
-  width: clamp(100px, 100%, 400px);
+  flex: 1;
+  min-width: 0;
 }
 .activities .card {
-  height: 400px;
+  height: 360px;
   display: flex;
   flex-direction: column;
   align-items: center;
   padding: 0;
-  box-shadow: 10px var(--main-bg-color);
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
 }
 .activities img {
   width: 100%;
@@ -365,9 +383,10 @@ footer {
   align-items: flex-start;
   padding-left: 40px;
   width: 100%;
-  margin-top: 60px;
+  margin-top: 35px;
   display: flex;
-  gap: 10rem;
+  gap: clamp(25px, 7vw, 100px);
+  flex-wrap: wrap;
   background-color: var(--main-bg-color);
 }
 
@@ -402,7 +421,7 @@ footer ul {
   /**** populaires ****/
   .populaires {
     width: 100%;
-    margin-top: 50px;
+    margin-top: 0;
   }
 
   .populaires-cards {
@@ -434,7 +453,7 @@ footer ul {
     display: flex;
     flex-direction: column;
     padding: 0;
-    box-shadow: 10px var(--main-bg-color);
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
   }
   .activities h3 {
     padding: 3px 7px;
@@ -451,7 +470,7 @@ footer ul {
     padding: 20px;
     display: flex;
     gap: 40px;
-    margin-top: 60px;
+    margin-top: 35px;
     background-color: var(--main-bg-color);
   }
   footer h2 {
@@ -471,7 +490,7 @@ footer ul {
 
 /* Small devices (phones, less than 768px) */
 
-@media (max-width: 768px) {
+@media (max-width: 767px) {
   body > header:nth-child(1) > div:nth-child(1) {
     margin-bottom: 2rem;
   }
@@ -494,7 +513,6 @@ footer ul {
     display: flex;
     font-size: large;
     gap: 0;
-    border-bottom: 2px;
     align-items: center;
 
   }
@@ -507,8 +525,7 @@ footer ul {
     border-bottom: solid 2px var(--main-bg-color);
   }
   .header_links a:hover {
-    border-top: 0;
-    border-bottom-color: 2px solid var(--main-color);
+    border-bottom-color: var(--main-color);
   }
   .header_links div {
     display: flex;
@@ -540,6 +557,7 @@ footer ul {
   }
   .section-title-searchBox input{
     width: 100%;
+    min-width: 0;
     border: none;
   }
   .section-title-searchBox button {
@@ -582,7 +600,7 @@ footer ul {
   .populaires {
     display: flex;
     flex-direction: column;
-    height: 700px;
+    height: auto;
   }
   .populaires h2 {
     margin-left: 30px;
@@ -602,8 +620,9 @@ footer ul {
   }
   .hebergements-and-populaires > .populaires {
     width: 100%;
-    padding: 0;
+    padding: 20px;
     margin: 0;
+    border-radius: 0;
   }
   .hebergements-and-populaires > .hebergements {
     background-color: white;
@@ -623,8 +642,9 @@ footer ul {
   .activitiesBox {
     display: flex;
     flex-direction: column;
-    width: 95%;
-    margin: 20px;
+    width: 100%;
+    margin: 0;
+    padding: 0 20px;
   }
   .activities h2 {
     margin-left: 30px;
@@ -645,4 +665,43 @@ footer ul {
     padding-left: 20px;
     font-size: large;
   }
+}
+
+/* Layout refinements and keyboard accessibility */
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 2px solid var(--main-color);
+  outline-offset: 3px;
+}
+.section-title-searchBox { max-width: 100%; }
+.section-title-searchBox input { min-width: 0; padding-inline: 12px; }
+.p_holder::placeholder { padding: 0; }
+#locationDotPic, #info, .section-title-searchBox button { flex-shrink: 0; }
+.activitiesBox { gap: 25px; align-items: stretch; }
+.activities h3 { margin: 0; padding: 15px; font-size: 16px; }
+.activities .card { align-items: stretch; overflow: hidden; }
+.activities img { flex: 1; min-height: 0; }
+.populaires-cards .card-content { min-width: 0; overflow-wrap: anywhere; }
+.hebergements-cards .card-content { flex: 1; overflow-wrap: anywhere; }
+@media (max-width: 1024px) {
+  .hebergements, .populaires { flex: auto; }
+  .activitiesBox { gap: 16px; }
+  .activities h3 { font-size: 14px; }
+  footer li { font-size: 16px; }
+}
+@media (max-width: 767px) {
+  .header_links a { border-top: 0; }
+  .section-title { padding-inline: 20px; }
+  .section-title-searchBox, .section-title-btnContainer { width: 100%; }
+  .section-title-btnContainer div { width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .section-title-btnContainer div > a { min-width: 0; max-width: none; width: 100%; margin: 0; padding: 8px; }
+  .section-title-infoBox { width: 100%; }
+  .populaires h2 { margin-left: 0; }
+  .populaires-cards { gap: 15px; }
+  .populaires-cards a { width: 100%; }
+  .populaires-cards .card { margin-top: 0; }
+  .hebergements-cards a { flex: auto; }
+  .activitiesBox a { flex: auto; width: 100%; }
+  .activities .card { height: 200px; }
+  footer { gap: 15px; padding: 20px; }
+  footer h2, footer li { padding-left: 0; }
 }

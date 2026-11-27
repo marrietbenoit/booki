@@ -1,77 +1,61 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Booki</title>
+    <title>Booki – Hébergements et activités à Marseille</title>
+    <meta name="description" content="Découvrez les hébergements et les activités à Marseille avec Booki, pour préparer vos vacances en ville ou en pleine nature.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Establish an early connection to the Font Awesome CDN -->
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
         integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
         crossorigin="anonymous" referrerpolicy="no-referrer"/>
     <link rel="stylesheet" href="./css/style.css">
 </head>
-
 <body>
-
     <header>
         <div>
-           
-            <img id="logo" src="images/logo/Booki.png" alt="company logo">
+            <img id="logo" src="images/logo/Booki.png" alt="Booki">
         </div>
-        <div class="header_links">
+        <nav class="header_links" aria-label="Navigation principale">
             <a href="#hebergements">Hébergements</a>
             <a href="#activities">Activités</a>
-        </div>
+        </nav>
     </header>
-
-
     <div class="main-container">
-
         <main>
-
             <section class="section-title">
                 <h1>Trouvez votre hébergement pour des vacances de rêve</h1>
                 <p>En plein centre-ville ou en pleine nature</p>
                 <div class="section-title-searchBox">
                     <div  id="locationDotPic">
-                       
-                        <img class="locationDot fa-solid " src="images/location-dot-solid.svg" alt="loccation icon">
+                        <img class="locationDot fa-solid " src="images/location-dot-solid.svg" alt="" aria-hidden="true">
                     </div>
-                    <form action="get">
-                        
-                        <input type="text" placeholder="Marseille, France" class="boldText p_holder" >
-                        <button class="boldText">
+                    <form method="get" action="">
+                        <input type="text" name="destination" aria-label="Destination" placeholder="Marseille, France" class="boldText p_holder">
+                        <button type="submit" class="boldText" aria-label="Rechercher">
                            <span> Rechercher</span>
-                           <img id="magnifyingGlass" src="images/icons/magnifying-glass-solid.svg" alt="maginfying glass icon">
-                          
+                           <img id="magnifyingGlass" src="images/icons/magnifying-glass-solid.svg" alt="" aria-hidden="true">
                         </button>
-                      
-                       
                     </form>
                 </div>
                 <div class="section-title-btnContainer">
-                    <p class="boldText">Filters</p>
+                    <p class="boldText">Filtres</p>
                     <div>
-                       
-                        <a href="#" class="btn"><img class="icons fa-solid" src="images/icons/money.svg" alt="money icon"> Economique </a>
-                        <a href="#" class="btn"><img class="icons fa-solid" src="images/icons/person.svg" alt="person icon"> Famillial</a>
-                   
-                    <a href="#" class="btn"><img class="icons fa-solid" src="images/icons/heart.svg" alt="heart icon"> Romantique</a>
-                    <a href="#" id="blue_btn" class="btn"><img  class="icons fa-solid" src="images/icons/fire.svg" alt="fire icon">Nos pépites</a>
+                        <a href="#" class="btn"><img class="icons fa-solid" src="images/icons/money.svg" alt="" aria-hidden="true"> Économique </a>
+                        <a href="#" class="btn"><img class="icons fa-solid" src="images/icons/person.svg" alt="" aria-hidden="true"> Familial</a>
+                    <a href="#" class="btn"><img class="icons fa-solid" src="images/icons/heart.svg" alt="" aria-hidden="true"> Romantique</a>
+                    <a href="#" id="blue_btn" class="btn"><img  class="icons fa-solid" src="images/icons/fire.svg" alt="" aria-hidden="true">Nos pépites</a>
                 </div>
                   </div>
-
-                  <div class="section-title-infoBox"> 
-                    <div id="info"> <img class="info fa-solid" src="images/icons/info-solid.svg" alt="info icon"></div>
+                  <div class="section-title-infoBox">
+                    <div id="info"> <img class="info fa-solid" src="images/icons/info-solid.svg" alt="" aria-hidden="true"></div>
                   <p>Plus de 500 logements sont disponibles dans cette ville</p>
                 </div>
-                 
             </section>
-
-
             <div class="hebergements-and-populaires">
                 <section class="hebergements" id="hebergements">
                     <h2>Hébergements à Marseille</h2>
@@ -79,10 +63,10 @@
                         <a href="#">
                             <article class="card">
                                 <img src="./images/hebergements/fred-kleber.jpg"
-                                    alt="Image de la chambre d'hôtel">
+                                    alt="Chambre lumineuse avec deux lits et une fenêtre">
                                 <div class="card-content">
                                     <div class="card-txt">
-                                        <h3 class="card-title">Hotel du port</h3>
+                                        <h3 class="card-title">Hôtel du port</h3>
                                         <p class="card-subtitle">Nuit à partir de 52<span class="euro">€</span></p>
                                     </div>
                                     <div class="card-rating">
@@ -99,10 +83,10 @@
                         <a href="#">
                             <article class="card">
                                 <img src="./images/hebergements/febrian-zakaria.jpg"
-                                    alt="Image de la chambre d'hôtel">
+                                    alt="Chambre avec lit et grande fenêtre">
                                 <div class="card-content">
                                     <div class="card-txt">
-                                        <h3 class="card-title">Hotel Chez Amina</h3>
+                                        <h3 class="card-title">Hôtel Chez Amina</h3>
                                         <p class="card-subtitle">Nuit à partir de 96<span class="euro">€</span></p>
                                     </div>
                                     <div class="card-rating">
@@ -119,7 +103,7 @@
                         <a href="#">
                             <article class="card">
                                 <img src="./images/hebergements/reisetopia.jpg"
-                                    alt="Image de la chambre d'hôtel">
+                                    alt="Chambre avec lit et rangements">
                                 <div class="card-content">
                                     <div class="card-txt">
                                         <h3 class="card-title">Hôtel Les mouettes</h3>
@@ -141,7 +125,7 @@
                         <a href="#">
                             <article class="card">
                                 <img src="./images/hebergements/annie-spratt.jpg"
-                                    alt="Image de la chambre d'hôtel">
+                                    alt="Chambre avec décoration marine bleue">
                                 <div class="card-content">
                                     <div class="card-txt">
                                         <h3 class="card-title">Hôtel de la mer</h3>
@@ -161,10 +145,10 @@
                         <a href="#">
                             <article class="card">
                                 <img src="./images/hebergements/marcus-loke.jpg"
-                                    alt="Image de la chambre d'hôtel">
+                                    alt="Lits superposés dans une auberge">
                                 <div class="card-content">
                                     <div class="card-txt">
-                                        <h3 class="card-title">Auberge La Canebiere</h3>
+                                        <h3 class="card-title">Auberge La Canebière</h3>
                                         <p class="card-subtitle">Nuit à partir de 25<span class="euro">€</span></p>
                                     </div>
                                     <div class="card-rating">
@@ -181,10 +165,10 @@
                         <a href="#">
                             <article class="card">
                                 <img src="./images/hebergements/nicate-lee.jpg"
-                                    alt="Image de la chambre d'hôtel">
+                                    alt="Lits superposés en bois">
                                 <div class="card-content">
                                     <div class="card-txt">
-                                        <h3 class="card-title">HAuberge Le Panier</h3>
+                                        <h3 class="card-title">Auberge Le Panier</h3>
                                         <p class="card-subtitle">Nuit à partir de 23<span class="euro">€</span></p>
                                     </div>
                                     <div class="card-rating">
@@ -199,11 +183,8 @@
                             </article>
                         </a>
                     </div>
-
                   <a class="hebergements_plus" href="#"><strong>Afficher plus</strong></a>
                 </section>
-
-
                 <section class="populaires" id="populaires">
                     <div class="populaires-title">
                         <h2 class="section-title">Les plus populaires</h2>
@@ -213,7 +194,7 @@
                         <a href="#">
                             <article class="card">
                                 <img src="./images/hebergements/emile-guillemot.jpg"
-                                    alt="Image de la chambre d'hôtel">
+                                    alt="Chambre avec mur vert et lustre">
                                 <div class="card-content">
                                     <div class="card-txt">
                                         <h3 class="card-title">Hôtel Le soleil du matin</h3>
@@ -233,7 +214,7 @@
                         <a href="#">
                             <article class="card">
                                 <img src="./images/hebergements/aw-creative.jpg"
-                                    alt="Image de la chambre d'hôtel ">
+                                    alt="Chambre avec tête de lit capitonnée">
                                 <div class="card-content">
                                     <div class="card-txt">
                                         <h3 class="card-title">Chambres d’hôtes Au cœur de l’eau</h3>
@@ -253,7 +234,7 @@
                         <a href="#">
                             <article class="card">
                                 <img src="./images/hebergements/febrian-zakaria2.jpg"
-                                    alt="Image de la chambre d'hôtel">
+                                    alt="Chambre avec lit double et lampe de chevet">
                                 <div class="card-content">
                                     <div class="card-txt">
                                         <h3 class="card-title">Hôtel Bleu et Blanc</h3>
@@ -273,15 +254,13 @@
                     </div>
                 </section>
             </div>
-            
-            <div class="activities" id="activities">
-
-                <h2>Activités à Marseille</h2>
-                <section class="activitiesBox">
+            <section class="activities" id="activities" aria-labelledby="activities-title">
+                <h2 id="activities-title">Activités à Marseille</h2>
+                <div class="activitiesBox">
                         <a href="#">
                             <article class="card">
                                 <img src="./images/activites/reno-laithienne.jpg"
-                                    alt="Image du vieux port'">
+                                    alt="Bateaux amarrés au Vieux-Port de Marseille">
                                 <div class="card-content">
                                     <div class="card-txt">
                                         <h3 class="card-title">Vieux-Port</h3>
@@ -289,11 +268,10 @@
                                 </div>
                             </article>
                         </a>
-
                         <a href="#">
                             <article class="card">
                                 <img src="./images/activites/paul-hermann.jpg"
-                                    alt="Image du fort de Pomègues vue d'en bas">
+                                    alt="Fort de Pomègues sur un terrain rocheux">
                                 <div class="card-content">
                                     <div class="card-txt">
                                         <h3 class="card-title">Fort de Pomègues</h3>
@@ -304,20 +282,18 @@
                         <a href="#">
                             <article class="card">
                                 <img src="./images/activites/kilyan-sockalingum.jpg"
-                                    alt="Image vue sur la mer deu fort de Pomégues">
+                                    alt="Falaises et mer dans le parc national des Calanques">
                                 <div class="card-content">
                                     <div class="card-txt">
-                                        <h3 class="card-title">Fort de Pomègues</h3>
+                                        <h3 class="card-title">Parc national des Calanques</h3>
                                     </div>
                                 </div>
                             </article>
                         </a>
-
-
                     <a href="#">
                         <article class="card">
                             <img src="./images/activites/florian-wehde.jpg"
-                                alt="Image de Notre-Dame_de-la-Garde de loin">
+                                alt="Vue de Marseille et de la basilique Notre-Dame de la Garde">
                             <div class="card-content">
                                 <div class="card-txt">
                                     <h3 class="card-title">Notre-Dame de la Garde</h3>
@@ -325,21 +301,16 @@
                             </div>
                         </article>
                     </a>
-                    
-                </section>
-            </div>
-            
+                </div>
+            </section>
         </main>
-
-    
     </div>
-
     <footer>
         <div>
-            <h2>A propos</h2>
+            <h2>À propos</h2>
             <ul>
                 <li><a href="#">Fonctionnement du site</a></li>
-                <li><a href="#">Condition générales</a></li>
+                <li><a href="#">Conditions générales</a></li>
         <li><a href="#">Données et confidentialité</a></li>
             </ul>
         </div>
@@ -347,7 +318,7 @@
             <h2>Nos hébergements</h2>
             <ul>
                 <li><a href="#">Charte qualité</a></li>
-                <li><a href="#">Proposer votre hotel</a></li>
+                <li><a href="#">Proposer votre hôtel</a></li>
             </ul>
         </div>
         <div>
@@ -357,11 +328,6 @@
             <li><a href="#">Nous contacter</a></li>
             </ul>
         </div>
-        <div>
-            
-           
-        </div>
     </footer>
 </body>
-
 </html>
